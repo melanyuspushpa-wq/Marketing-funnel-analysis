@@ -1,0 +1,7 @@
+Insights
+1️⃣ Contacts → Leads
+“There is a noticeable drop-off from Contacts to Leads in the funnel. Many potential customers do not progress to the lead stage. The main reasons could be that customers are not interested in the service, the approach taken by the agent is not fully effective, or the customers do not fully recognize that this product/service meets their needs. Improving communication strategies and better identifying interested contacts can help reduce this drop-off.”
+2️⃣ Leads → Customers
+“The overall conversion from Leads to Customers is 11.26%, indicating a significant drop-off of 88.74%. This shows that while many people initially show interest and become Leads, the majority do not progress to become Customers. The drop-off may be due to factors such as lack of trust, leads not being ready to make a purchase, ineffective follow-up, or the product/service not fully meeting customer expectations. Enhancing customer engagement, building trust, and timely follow-ups can help improve conversion at this stage.”
+3️⃣ Channel-wise Analysis
+“Analyzing the funnel by channel shows that Cellular leads have the highest conversion rate, indicating that this channel is more effective at turning Leads into Customers. In contrast, Telephone leads have the lowest conversion rate, suggesting that this channel may need improvements in approach, follow-up, or engagement strategies. Focusing on the high-performing Cellular channel and optimizing Telephone interactions can help improve overall Lead → Customer conversion.”
